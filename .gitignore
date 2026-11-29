@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.netlify/
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+coverage/
+
+test-results/
+playwright-report/
+
+.next-*/
+
+__pycache__/
+*.pyc
